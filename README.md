@@ -6,6 +6,7 @@ To run this project, you need to have Python installed. Clone the repository and
 
 ```bash
 pip install -r requirements.txt
+```
 
 Club Submission Details:
 Name: Lishon Miranda

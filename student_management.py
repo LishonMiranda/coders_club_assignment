@@ -39,13 +39,17 @@ def create():
     if len(marks) != 3:
         print("Enter marks for 3 subjects...")
         return
-    ws.append([usn, name, age, grade, *marks, sum(map(int, marks)), sum(map(int, marks))/3])
-    cprint("Student added successfully.", 'green', attrs=['bold'])
-    wb.save('students.xlsx')
+    try:
+        ws.append([usn, name, age, grade, *marks, sum(map(int, marks)), sum(map(int, marks))/3])
+        cprint("Student added successfully.", 'green', attrs=['bold'])
+        wb.save('students.xlsx')
+    except ValueError:
+        print("Enter valid marks...")
+        return 
 
 def view():
     for row in ws.iter_rows(min_row=2, values_only=True):
-        cprint(f"{row[0]}: {row[1]}, Grade: {row[2]} ", 'green', attrs=['bold'])
+        cprint(f"{row[0]}: {row[1]}, Grade: {row[3]} ", 'green', attrs=['bold'])
 
 def delete():   
     usn = input("Enter the USN of the student to delete: ")
