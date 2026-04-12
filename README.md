@@ -1,9 +1,11 @@
 # coders_club_assignment
 A project submission for the Coder's Club. 
-Prerequisites:
-1. Ensure you have Python 3.x installed on your system.
-2. Install dependencies: This module requires termcolor module.
-  pip install termcolor
+## Installation
+
+To run this project, you need to have Python installed. Clone the repository and install the required dependencies using pip:
+
+```bash
+pip install -r requirements.txt
 
 Club Submission Details:
 Name: Lishon Miranda
